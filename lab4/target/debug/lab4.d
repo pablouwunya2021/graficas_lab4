@@ -1,0 +1,1 @@
+C:\Users\Pablo\Documents\graficas_lab4\lab4\target\debug\lab4.exe: C:\Users\Pablo\Documents\graficas_lab4\lab4\src\color.rs C:\Users\Pablo\Documents\graficas_lab4\lab4\src\framebuffer.rs C:\Users\Pablo\Documents\graficas_lab4\lab4\src\main.rs C:\Users\Pablo\Documents\graficas_lab4\lab4\src\obj_loader.rs C:\Users\Pablo\Documents\graficas_lab4\lab4\src\triangle.rs
